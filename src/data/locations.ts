@@ -1,15 +1,47 @@
-// Image imports
+// Image imports - Heritage
 import ajantaCaves from "@/assets/locations/ajanta-caves.jpg";
 import elephantaCaves from "@/assets/locations/elephanta-caves.jpg";
+import victorianGothic from "@/assets/locations/victorian-gothic.jpg";
 import raigad from "@/assets/locations/raigad.jpg";
+import shivneri from "@/assets/locations/shivneri.jpg";
+import sindhudurg from "@/assets/locations/sindhudurg.jpg";
+import lohgad from "@/assets/locations/lohgad.jpg";
+import rajgad from "@/assets/locations/rajgad.jpg";
+import murudJanjira from "@/assets/locations/murud-janjira.jpg";
+import vijaydurg from "@/assets/locations/vijaydurg.jpg";
+import pratapgad from "@/assets/locations/pratapgad.jpg";
 import shaniwarWada from "@/assets/locations/shaniwar-wada.jpg";
-import trimbakeshwar from "@/assets/locations/trimbakeshwar.jpg";
-import kolhapurTemple from "@/assets/locations/kolhapur-temple.jpg";
-import alibag from "@/assets/locations/alibag.jpg";
-import ganapatipule from "@/assets/locations/ganapatipule.jpg";
-import tadoba from "@/assets/locations/tadoba.jpg";
-import ashtavinayak from "@/assets/locations/ashtavinayak.jpg";
+import agaKhanPalace from "@/assets/locations/aga-khan-palace.jpg";
+import devgiriFort from "@/assets/locations/devgiri-fort.jpg";
 import gatewayIndia from "@/assets/gateway-india.jpg";
+
+// Image imports - Religion
+import trimbakeshwar from "@/assets/locations/trimbakeshwar.jpg";
+import bhimashankar from "@/assets/locations/bhimashankar.jpg";
+import grishneshwar from "@/assets/locations/grishneshwar.jpg";
+import aundhaNagnath from "@/assets/locations/aundha-nagnath.jpg";
+import parliVaijnath from "@/assets/locations/parli-vaijnath.jpg";
+import kolhapurTemple from "@/assets/locations/kolhapur-temple.jpg";
+import teljaBhavani from "@/assets/locations/tulja-bhavani.jpg";
+import saptashrungi from "@/assets/locations/saptashrungi.jpg";
+import renukaMata from "@/assets/locations/renuka-mata.jpg";
+import hajiAli from "@/assets/locations/haji-ali.jpg";
+import dagdusheth from "@/assets/locations/dagdusheth.jpg";
+
+// Image imports - Coastal
+import alibag from "@/assets/locations/alibag.jpg";
+import kashid from "@/assets/locations/kashid.jpg";
+import ganapatipule from "@/assets/locations/ganapatipule.jpg";
+import guhagar from "@/assets/locations/guhagar.jpg";
+
+// Image imports - Wildlife
+import tadoba from "@/assets/locations/tadoba.jpg";
+import pench from "@/assets/locations/pench.jpg";
+import lonar from "@/assets/locations/lonar.jpg";
+import amboli from "@/assets/locations/amboli.jpg";
+
+// Image imports - Special
+import ashtavinayak from "@/assets/locations/ashtavinayak.jpg";
 
 export interface Location {
   id: string;
