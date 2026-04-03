@@ -155,7 +155,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "sindhudurg",
       name: "Sindhudurg Fort",
-      image: alibag,
+      image: sindhudurg,
       description: "Sindhudurg Fort is a historic sea fort built by Chhatrapati Shivaji Maharaj in 1664 off the coast of Malvan in Sindhudurg district. This island fortress spans approximately 48 acres and is built on a rocky islet in the Arabian Sea. The fort took about 3 years and 3,000 workers to complete, using massive quantities of iron for foundation pillars sunk into the sea bed. Sindhudurg is unique as it houses the only temple of Chhatrapati Shivaji Maharaj, where his handprint and footprint are preserved. The fort's walls stretch for about 2 km and feature 52 bastions. The main entrance is cleverly concealed to confuse invaders. Inside the fort, visitors can explore the Shivaji temple, old wells with sweet water despite being surrounded by the sea, and remnants of residential quarters. The surrounding Malvan coast is famous for its Alphonso mangoes, cashew nuts, and Malvani cuisine. Scuba diving and snorkeling are popular activities near the fort's waters, which teem with marine life. The fort never fell to any invading force throughout its history, standing true to its name which means 'conquest of the ocean.'",
       history: "Built between 1664-1667 by Shivaji Maharaj using 100 Portuguese masons, the fort was designed to protect the Maratha coastline. The foundation stones were laid using a mixture of lead and stone to anchor them in the seabed — a revolutionary engineering technique for the time.",
       nearbyPlaces: ["Malvan (1 km by boat)", "Tarkarli Beach (8 km)", "Tsunami Island (2 km)", "Vijaydurg Fort (60 km)", "Vengurla (25 km)"]
@@ -163,7 +163,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "lohgad",
       name: "Lohgad Fort",
-      image: raigad,
+      image: lohgad,
       description: "Lohgad, meaning 'Iron Fort,' is a prominent hill fort located near Lonavala in the Pune district of Maharashtra. Rising to an elevation of 3,400 feet above sea level, Lohgad is connected to the nearby Visapur Fort by a ridge. The fort is renowned for its Vinchu Kata (Scorpion's Tail), a narrow fortified path that juts out from the main fort and provides breathtaking views of Pawna Dam and the surrounding Sahyadri mountains. The four grand gates — Ganesh Darwaja, Narayan Darwaja, Hanuman Darwaja, and Maha Darwaja — lead visitors through a dramatic approach to the fort's summit. Lohgad's strategic location overlooking the ancient trade route between the Konkan coast and the Deccan plateau made it a coveted military possession. The fort features water cisterns, the Laxmi Kothi, and several bastions in good condition. During monsoon season, the fort transforms into a misty paradise with waterfalls cascading down the hillsides and lush greenery covering every surface. It is one of the most popular trekking destinations near Pune and Mumbai.",
       history: "Lohgad has changed hands multiple times — from the Satavahanas to the Chalukyas, Rashtrakutas, Yadavas, Bahmanis, Mughals, and finally the Marathas. Shivaji Maharaj used this fort to store the treasure plundered from Surat in 1670.",
       nearbyPlaces: ["Visapur Fort (1 km)", "Bhaja Caves (5 km)", "Lonavala (10 km)", "Pawna Dam (8 km)", "Karla Caves (15 km)"]
@@ -171,7 +171,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "rajgad",
       name: "Rajgad Fort",
-      image: raigad,
+      image: rajgad,
       description: "Rajgad, meaning 'King's Fort,' was the capital of the Maratha Empire for nearly 26 years before Shivaji shifted to Raigad. Located about 60 km southwest of Pune, this massive hill fort stands at 4,600 feet and is one of the grandest forts in Maharashtra. The fort has three machis (plateaus) — Suvela Machi, Sanjivani Machi, and Padmavati Machi — each fortified and spread over a vast area. Padmavati Machi houses the Padmavati temple and the ruins of the royal palace where Shivaji spent considerable time planning his military campaigns. The Bale Killa (citadel) at the top offers panoramic views extending to Torna Fort and the Sinhagad range. Rajgad witnessed many historic events including the tragic death of Shivaji's queen Sai Bai. The fort's water management system with numerous cisterns and tanks is an engineering marvel. The trek to Rajgad is moderately difficult, taking about 3-4 hours through dense forests. The fort's immense size — it takes a full day to explore all three machis — makes it one of the most rewarding fort treks in the Sahyadri range.",
       history: "Originally called Murumdev, the fort was captured by Shivaji in 1647 at the age of just 15. He renamed it Rajgad and made it his capital from 1648 to 1674. The Treaty of Purandar (1665) between Shivaji and Jai Singh I was deliberated from this fort.",
       nearbyPlaces: ["Torna Fort (10 km)", "Sinhagad Fort (25 km)", "Pune (60 km)", "Bhor (20 km)", "Gunjavane (base village)"]
@@ -179,7 +179,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "murud-janjira",
       name: "Murud-Janjira",
-      image: alibag,
+      image: murudJanjira,
       description: "Murud-Janjira is a remarkable island fortress situated in the Arabian Sea off the coast of Murud village in Raigad district. It is considered one of the strongest marine forts in India and is notable for being the only fort along India's western coast that remained unconquered throughout its history. Built on an oval-shaped rock, the fort covers approximately 22 acres and features walls that rise 40 feet high from the sea. The fort has 26 bastions, of which 22 are still intact, and once housed a self-contained township with palaces, mosques, a freshwater lake, and even a small market. The main gate faces the Indian Ocean, and a second gate opens toward the mainland for supply access. Three enormous cannons named Kalal Bangadi, Chavri, and Landa Kasam still stand on the bastions, showcasing the fort's formidable military heritage. Even Shivaji Maharaj and later the Portuguese and British attempted to capture this fort but failed, earning it the reputation as the unconquerable fortress. The Siddis, who were of African origin, ruled this territory for centuries.",
       history: "Originally a small wooden fort built by a local fisherman chief in the 15th century, it was captured by Sidi Amber, the Abyssinian general. The Siddi dynasty ruled from here for over 400 years, maintaining independence even from the Maratha Empire and the British.",
       nearbyPlaces: ["Murud Beach (1 km by boat)", "Kashid Beach (30 km)", "Alibag (55 km)", "Phansad Wildlife Sanctuary (20 km)", "Raigad Fort (55 km)"]
@@ -187,7 +187,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "vijaydurg",
       name: "Vijaydurg Fort",
-      image: alibag,
+      image: vijaydurg,
       description: "Vijaydurg, located in the Sindhudurg district, is one of the oldest forts on the Maharashtra coastline and considered the most formidable sea fort of the Maratha naval fleet. Originally built by Raja Bhoja of the Shilahar dynasty between 1193-1205 CE, this fort was significantly expanded by Shivaji Maharaj who added the outer sea wall and transformed it into a major naval base. The fort covers about 17 acres and features three layers of fortification walls surrounded by the Arabian Sea on three sides. The distinctive triple-walled defense system with 27 bastions made it virtually impregnable. Inside the fort are ruins of Shivaji's shipbuilding facility, granaries, freshwater wells, and a small harbor. The fort served as the headquarters of the Maratha Navy under the legendary Admiral Kanhoji Angre, who used it to challenge European naval supremacy in the Arabian Sea. The surrounding coastline with its rugged cliffs and pristine waters provides a stunning backdrop. Vijaydurg remained under Maratha control until 1818 when it was taken by the British through diplomatic negotiation rather than military conquest.",
       history: "After the Shilahars, the fort passed through Bahmani and Adil Shahi sultans before Shivaji captured it in 1653. Kanhoji Angre, the Maratha naval commander, made it his primary base from 1698-1729, successfully challenging Portuguese, Dutch, and British ships.",
       nearbyPlaces: ["Devgad (15 km)", "Sindhudurg Fort (60 km)", "Tarkarli (70 km)", "Ganpatipule (90 km)", "Ratnagiri (95 km)"]
@@ -195,7 +195,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "pratapgad",
       name: "Pratapgad Fort",
-      image: raigad,
+      image: pratapgad,
       description: "Pratapgad, meaning 'Fort of Valor,' stands at 3,500 feet in the Satara district of Maharashtra and is famous as the site of the legendary Battle of Pratapgad in 1659. This fort was built by Shivaji Maharaj's master builder Moropant Trimbak Pingle and was completed in just three years. The fort is divided into an upper fort (Bale Killa) and a lower fort, connected by steep stairs. The Mahadev Temple dedicated to Lord Shiva sits at the upper fort and was built simultaneously with the fort's construction. At the base of the fort stands a grand statue of Shivaji Maharaj, one of the tallest in Maharashtra. The fort is surrounded by dense forests and overlooks the scenic Koyna Valley. Pratapgad hosts an annual festival commemorating the Battle of Pratapgad, drawing thousands of visitors. The fort's strategic location provided a commanding view of the trade routes passing through the valley below. The architecture showcases typical Maratha military engineering with bastions, watch towers, and concealed passages designed for guerrilla warfare tactics.",
       history: "Built between 1656-1658, the fort gained fame during the Battle of Pratapgad (November 10, 1659) where Shivaji killed Afzal Khan, the Bijapur general, in a historic hand-to-hand combat that is celebrated in Maratha folklore to this day.",
       story: "The legendary tale recounts how Afzal Khan, a towering warrior, came to embrace Shivaji with hidden daggers. Shivaji, suspecting treachery, wore armor beneath his clothes and carried a 'wagh nakh' (tiger claws). When Khan attacked, Shivaji struck back, turning the ambush against the would-be assassin.",
