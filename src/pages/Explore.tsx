@@ -51,6 +51,7 @@ const Explore = () => {
             {categories.map((cat, i) => (
               <button
                 key={cat.title}
+                onClick={() => navigate(`/explore/${cat.title.toLowerCase().replace(" ", "-")}`)}
                 className="group relative bg-card/60 backdrop-blur-md border border-border/50 rounded-xl p-8 text-left transition-all duration-300 hover:border-primary/50 hover:bg-card/80 hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/10 animate-scale-in"
                 style={{ animationDelay: `${i * 100}ms`, animationFillMode: "backwards" }}
               >
