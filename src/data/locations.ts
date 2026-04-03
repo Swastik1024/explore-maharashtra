@@ -147,7 +147,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "shivneri",
       name: "Shivneri Fort",
-      image: raigad,
+      image: shivneri,
       description: "Shivneri Fort, located near Junnar in Pune district, is the birthplace of Chhatrapati Shivaji Maharaj, the founder of the Maratha Empire. This ancient hill fort sits at an elevation of about 3,500 feet and has a history dating back to the Satavahana period (1st century CE). The fort is known for its seven gates, extensive fortifications, and the Shivai Devi temple from which Shivaji derived his name. Jijabai, Shivaji's mother, stayed at this fort during the time of his birth on February 19, 1630. The fort features natural water cisterns (tanks) that provided year-round water supply, making it self-sufficient during sieges. The Badami Talav (Almond Lake) at the top offers a serene ambiance. Visitors can see the exact chamber believed to be the birthroom of Shivaji, now preserved as a memorial with a statue of young Shivaji and Jijabai. The trek to the fort involves climbing approximately 300 steps through multiple gates, each designed to slow down enemy advances. Shivneri stands as an enduring symbol of Maratha heritage and the birthplace of a leader who changed the course of Indian history.",
       history: "The fort has been controlled by various dynasties including the Satavahanas, Chalukyas, Rashtrakutas, Yadavas, Bahmanis, and Nizam Shahis before coming under Maratha control. It was here that Shahaji Bhonsale kept his wife Jijabai during her pregnancy for safety.",
       nearbyPlaces: ["Junnar (3 km)", "Lenyadri Caves (5 km)", "Ozar (8 km)", "Narayangad (20 km)", "Pune (94 km)"]
@@ -229,7 +229,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "devgiri-fort",
       name: "Devgiri (Daulatabad) Fort",
-      image: raigad,
+      image: devgiriFort,
       description: "Devgiri Fort, later known as Daulatabad Fort, is a historic fortification located about 15 km from Aurangabad. Considered one of the most powerful forts of medieval India, it stands on a conical hill rising 200 meters above the surrounding countryside. The fort is famous for its multiple layers of defense, including a deep moat that could be filled with water, a labyrinthine tunnel designed to confuse invaders with darkness and narrow passages, and a system where hot oil or boiling water could be poured on attackers through wall openings. The Chand Minar, a 210-foot tower within the fort complex, is one of the most prominent landmarks visible from miles around. The fort features the Chini Mahal where Abul Hasan Tana Shah, the last king of Golconda, was imprisoned. The climb to the top takes visitors through several gates, dark tunnels, and past ingenious defense mechanisms. From the summit, the panoramic views of the Deccan plateau are spectacular. The fort represents a unique engineering achievement of medieval India, with innovations in military defense that were centuries ahead of their time.",
       history: "Built in the 12th century by the Yadava dynasty, the fort was later captured by Alauddin Khalji in 1296. Sultan Muhammad bin Tughlaq famously shifted his entire capital from Delhi to Daulatabad in 1327, forcing the entire population to march over 1,100 km.",
       nearbyPlaces: ["Aurangabad (15 km)", "Ellora Caves (15 km)", "Ajanta Caves (100 km)", "Bibi Ka Maqbara (13 km)", "Khuldabad (22 km)"]
@@ -339,7 +339,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "kashid",
       name: "Kashid Beach",
-      image: alibag,
+      image: kashid,
       description: "Kashid Beach is one of the most beautiful white-sand beaches on the Maharashtra coast, located in Raigad district about 30 km from Alibag. Known for its crystal-clear blue waters and fine white sand — a rarity on India's western coast — Kashid is often compared to Goa's finest beaches. The beach stretches for about 3 km and is flanked by casuarina trees and rocky hills that provide a picturesque backdrop. Unlike many crowded beaches, Kashid maintains a relatively peaceful atmosphere, especially on weekdays. The beach is ideal for swimming as the waters are calm with gentle waves. Several beach shacks and small restaurants serve fresh seafood and local Konkani dishes. Adventure activities including ATV rides, horse riding, and water sports are available. The drive to Kashid through the coastal Konkan roads is itself a scenic journey with views of the Arabian Sea, rice paddies, and coconut groves. The nearby Phansad Wildlife Sanctuary adds an ecological dimension to the visit with opportunities to spot wildlife and birds in a coastal forest setting.",
       history: "Kashid has traditionally been a fishing village and is part of the ancient Konkan coast that served as a trading route for centuries. The beach gained tourism prominence in the 1990s as an alternative to overcrowded Goa beaches.",
       nearbyPlaces: ["Alibag (30 km)", "Murud-Janjira (25 km)", "Phansad Wildlife Sanctuary (10 km)", "Revdanda Fort (15 km)", "Korlai Fort & Lighthouse (18 km)"]
