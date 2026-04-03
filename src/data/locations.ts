@@ -42,6 +42,39 @@ import amboli from "@/assets/locations/amboli.jpg";
 
 // Image imports - Special
 import ashtavinayak from "@/assets/locations/ashtavinayak.jpg";
+// Coastal unique images
+import murudBeach from "@/assets/locations/murud-beach.jpg";
+import nagaon from "@/assets/locations/nagaon.jpg";
+import varsoli from "@/assets/locations/varsoli.jpg";
+import kihim from "@/assets/locations/kihim.jpg";
+import guhagarBeach from "@/assets/locations/guhagar-beach.jpg";
+import areWare from "@/assets/locations/are-ware.jpg";
+import karde from "@/assets/locations/karde.jpg";
+import velneshwarImg from "@/assets/locations/velneshwar.jpg";
+import anjarle from "@/assets/locations/anjarle.jpg";
+
+// Wildlife unique images
+import penchPark from "@/assets/locations/pench-park.jpg";
+import melghat from "@/assets/locations/melghat.jpg";
+import sanjayGandhi from "@/assets/locations/sanjay-gandhi.jpg";
+import navegaon from "@/assets/locations/navegaon.jpg";
+import gugamal from "@/assets/locations/gugamal.jpg";
+import chandoli from "@/assets/locations/chandoli.jpg";
+import bhimashankarWls from "@/assets/locations/bhimashankar-wls.jpg";
+import radhanagri from "@/assets/locations/radhanagri.jpg";
+import nagzira from "@/assets/locations/nagzira.jpg";
+import tipeshwarImg from "@/assets/locations/tipeshwar.jpg";
+import karnalaImg from "@/assets/locations/karnala.jpg";
+import thaneCreek from "@/assets/locations/thane-creek.jpg";
+import phansad from "@/assets/locations/phansad.jpg";
+import koyna from "@/assets/locations/koyna.jpg";
+import tamhini from "@/assets/locations/tamhini.jpg";
+import bor from "@/assets/locations/bor.jpg";
+
+// Religious unique images
+import hajiAliDargah from "@/assets/locations/haji-ali-dargah.jpg";
+import dagdushethTemple from "@/assets/locations/dagdusheth-temple.jpg";
+
 
 export interface Location {
   id: string;
@@ -114,7 +147,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "shivneri",
       name: "Shivneri Fort",
-      image: raigad,
+      image: shivneri,
       description: "Shivneri Fort, located near Junnar in Pune district, is the birthplace of Chhatrapati Shivaji Maharaj, the founder of the Maratha Empire. This ancient hill fort sits at an elevation of about 3,500 feet and has a history dating back to the Satavahana period (1st century CE). The fort is known for its seven gates, extensive fortifications, and the Shivai Devi temple from which Shivaji derived his name. Jijabai, Shivaji's mother, stayed at this fort during the time of his birth on February 19, 1630. The fort features natural water cisterns (tanks) that provided year-round water supply, making it self-sufficient during sieges. The Badami Talav (Almond Lake) at the top offers a serene ambiance. Visitors can see the exact chamber believed to be the birthroom of Shivaji, now preserved as a memorial with a statue of young Shivaji and Jijabai. The trek to the fort involves climbing approximately 300 steps through multiple gates, each designed to slow down enemy advances. Shivneri stands as an enduring symbol of Maratha heritage and the birthplace of a leader who changed the course of Indian history.",
       history: "The fort has been controlled by various dynasties including the Satavahanas, Chalukyas, Rashtrakutas, Yadavas, Bahmanis, and Nizam Shahis before coming under Maratha control. It was here that Shahaji Bhonsale kept his wife Jijabai during her pregnancy for safety.",
       nearbyPlaces: ["Junnar (3 km)", "Lenyadri Caves (5 km)", "Ozar (8 km)", "Narayangad (20 km)", "Pune (94 km)"]
@@ -122,7 +155,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "sindhudurg",
       name: "Sindhudurg Fort",
-      image: alibag,
+      image: sindhudurg,
       description: "Sindhudurg Fort is a historic sea fort built by Chhatrapati Shivaji Maharaj in 1664 off the coast of Malvan in Sindhudurg district. This island fortress spans approximately 48 acres and is built on a rocky islet in the Arabian Sea. The fort took about 3 years and 3,000 workers to complete, using massive quantities of iron for foundation pillars sunk into the sea bed. Sindhudurg is unique as it houses the only temple of Chhatrapati Shivaji Maharaj, where his handprint and footprint are preserved. The fort's walls stretch for about 2 km and feature 52 bastions. The main entrance is cleverly concealed to confuse invaders. Inside the fort, visitors can explore the Shivaji temple, old wells with sweet water despite being surrounded by the sea, and remnants of residential quarters. The surrounding Malvan coast is famous for its Alphonso mangoes, cashew nuts, and Malvani cuisine. Scuba diving and snorkeling are popular activities near the fort's waters, which teem with marine life. The fort never fell to any invading force throughout its history, standing true to its name which means 'conquest of the ocean.'",
       history: "Built between 1664-1667 by Shivaji Maharaj using 100 Portuguese masons, the fort was designed to protect the Maratha coastline. The foundation stones were laid using a mixture of lead and stone to anchor them in the seabed — a revolutionary engineering technique for the time.",
       nearbyPlaces: ["Malvan (1 km by boat)", "Tarkarli Beach (8 km)", "Tsunami Island (2 km)", "Vijaydurg Fort (60 km)", "Vengurla (25 km)"]
@@ -130,7 +163,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "lohgad",
       name: "Lohgad Fort",
-      image: raigad,
+      image: lohgad,
       description: "Lohgad, meaning 'Iron Fort,' is a prominent hill fort located near Lonavala in the Pune district of Maharashtra. Rising to an elevation of 3,400 feet above sea level, Lohgad is connected to the nearby Visapur Fort by a ridge. The fort is renowned for its Vinchu Kata (Scorpion's Tail), a narrow fortified path that juts out from the main fort and provides breathtaking views of Pawna Dam and the surrounding Sahyadri mountains. The four grand gates — Ganesh Darwaja, Narayan Darwaja, Hanuman Darwaja, and Maha Darwaja — lead visitors through a dramatic approach to the fort's summit. Lohgad's strategic location overlooking the ancient trade route between the Konkan coast and the Deccan plateau made it a coveted military possession. The fort features water cisterns, the Laxmi Kothi, and several bastions in good condition. During monsoon season, the fort transforms into a misty paradise with waterfalls cascading down the hillsides and lush greenery covering every surface. It is one of the most popular trekking destinations near Pune and Mumbai.",
       history: "Lohgad has changed hands multiple times — from the Satavahanas to the Chalukyas, Rashtrakutas, Yadavas, Bahmanis, Mughals, and finally the Marathas. Shivaji Maharaj used this fort to store the treasure plundered from Surat in 1670.",
       nearbyPlaces: ["Visapur Fort (1 km)", "Bhaja Caves (5 km)", "Lonavala (10 km)", "Pawna Dam (8 km)", "Karla Caves (15 km)"]
@@ -138,7 +171,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "rajgad",
       name: "Rajgad Fort",
-      image: raigad,
+      image: rajgad,
       description: "Rajgad, meaning 'King's Fort,' was the capital of the Maratha Empire for nearly 26 years before Shivaji shifted to Raigad. Located about 60 km southwest of Pune, this massive hill fort stands at 4,600 feet and is one of the grandest forts in Maharashtra. The fort has three machis (plateaus) — Suvela Machi, Sanjivani Machi, and Padmavati Machi — each fortified and spread over a vast area. Padmavati Machi houses the Padmavati temple and the ruins of the royal palace where Shivaji spent considerable time planning his military campaigns. The Bale Killa (citadel) at the top offers panoramic views extending to Torna Fort and the Sinhagad range. Rajgad witnessed many historic events including the tragic death of Shivaji's queen Sai Bai. The fort's water management system with numerous cisterns and tanks is an engineering marvel. The trek to Rajgad is moderately difficult, taking about 3-4 hours through dense forests. The fort's immense size — it takes a full day to explore all three machis — makes it one of the most rewarding fort treks in the Sahyadri range.",
       history: "Originally called Murumdev, the fort was captured by Shivaji in 1647 at the age of just 15. He renamed it Rajgad and made it his capital from 1648 to 1674. The Treaty of Purandar (1665) between Shivaji and Jai Singh I was deliberated from this fort.",
       nearbyPlaces: ["Torna Fort (10 km)", "Sinhagad Fort (25 km)", "Pune (60 km)", "Bhor (20 km)", "Gunjavane (base village)"]
@@ -146,7 +179,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "murud-janjira",
       name: "Murud-Janjira",
-      image: alibag,
+      image: murudJanjira,
       description: "Murud-Janjira is a remarkable island fortress situated in the Arabian Sea off the coast of Murud village in Raigad district. It is considered one of the strongest marine forts in India and is notable for being the only fort along India's western coast that remained unconquered throughout its history. Built on an oval-shaped rock, the fort covers approximately 22 acres and features walls that rise 40 feet high from the sea. The fort has 26 bastions, of which 22 are still intact, and once housed a self-contained township with palaces, mosques, a freshwater lake, and even a small market. The main gate faces the Indian Ocean, and a second gate opens toward the mainland for supply access. Three enormous cannons named Kalal Bangadi, Chavri, and Landa Kasam still stand on the bastions, showcasing the fort's formidable military heritage. Even Shivaji Maharaj and later the Portuguese and British attempted to capture this fort but failed, earning it the reputation as the unconquerable fortress. The Siddis, who were of African origin, ruled this territory for centuries.",
       history: "Originally a small wooden fort built by a local fisherman chief in the 15th century, it was captured by Sidi Amber, the Abyssinian general. The Siddi dynasty ruled from here for over 400 years, maintaining independence even from the Maratha Empire and the British.",
       nearbyPlaces: ["Murud Beach (1 km by boat)", "Kashid Beach (30 km)", "Alibag (55 km)", "Phansad Wildlife Sanctuary (20 km)", "Raigad Fort (55 km)"]
@@ -154,7 +187,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "vijaydurg",
       name: "Vijaydurg Fort",
-      image: alibag,
+      image: vijaydurg,
       description: "Vijaydurg, located in the Sindhudurg district, is one of the oldest forts on the Maharashtra coastline and considered the most formidable sea fort of the Maratha naval fleet. Originally built by Raja Bhoja of the Shilahar dynasty between 1193-1205 CE, this fort was significantly expanded by Shivaji Maharaj who added the outer sea wall and transformed it into a major naval base. The fort covers about 17 acres and features three layers of fortification walls surrounded by the Arabian Sea on three sides. The distinctive triple-walled defense system with 27 bastions made it virtually impregnable. Inside the fort are ruins of Shivaji's shipbuilding facility, granaries, freshwater wells, and a small harbor. The fort served as the headquarters of the Maratha Navy under the legendary Admiral Kanhoji Angre, who used it to challenge European naval supremacy in the Arabian Sea. The surrounding coastline with its rugged cliffs and pristine waters provides a stunning backdrop. Vijaydurg remained under Maratha control until 1818 when it was taken by the British through diplomatic negotiation rather than military conquest.",
       history: "After the Shilahars, the fort passed through Bahmani and Adil Shahi sultans before Shivaji captured it in 1653. Kanhoji Angre, the Maratha naval commander, made it his primary base from 1698-1729, successfully challenging Portuguese, Dutch, and British ships.",
       nearbyPlaces: ["Devgad (15 km)", "Sindhudurg Fort (60 km)", "Tarkarli (70 km)", "Ganpatipule (90 km)", "Ratnagiri (95 km)"]
@@ -162,7 +195,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "pratapgad",
       name: "Pratapgad Fort",
-      image: raigad,
+      image: pratapgad,
       description: "Pratapgad, meaning 'Fort of Valor,' stands at 3,500 feet in the Satara district of Maharashtra and is famous as the site of the legendary Battle of Pratapgad in 1659. This fort was built by Shivaji Maharaj's master builder Moropant Trimbak Pingle and was completed in just three years. The fort is divided into an upper fort (Bale Killa) and a lower fort, connected by steep stairs. The Mahadev Temple dedicated to Lord Shiva sits at the upper fort and was built simultaneously with the fort's construction. At the base of the fort stands a grand statue of Shivaji Maharaj, one of the tallest in Maharashtra. The fort is surrounded by dense forests and overlooks the scenic Koyna Valley. Pratapgad hosts an annual festival commemorating the Battle of Pratapgad, drawing thousands of visitors. The fort's strategic location provided a commanding view of the trade routes passing through the valley below. The architecture showcases typical Maratha military engineering with bastions, watch towers, and concealed passages designed for guerrilla warfare tactics.",
       history: "Built between 1656-1658, the fort gained fame during the Battle of Pratapgad (November 10, 1659) where Shivaji killed Afzal Khan, the Bijapur general, in a historic hand-to-hand combat that is celebrated in Maratha folklore to this day.",
       story: "The legendary tale recounts how Afzal Khan, a towering warrior, came to embrace Shivaji with hidden daggers. Shivaji, suspecting treachery, wore armor beneath his clothes and carried a 'wagh nakh' (tiger claws). When Khan attacked, Shivaji struck back, turning the ambush against the would-be assassin.",
@@ -196,7 +229,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "devgiri-fort",
       name: "Devgiri (Daulatabad) Fort",
-      image: raigad,
+      image: devgiriFort,
       description: "Devgiri Fort, later known as Daulatabad Fort, is a historic fortification located about 15 km from Aurangabad. Considered one of the most powerful forts of medieval India, it stands on a conical hill rising 200 meters above the surrounding countryside. The fort is famous for its multiple layers of defense, including a deep moat that could be filled with water, a labyrinthine tunnel designed to confuse invaders with darkness and narrow passages, and a system where hot oil or boiling water could be poured on attackers through wall openings. The Chand Minar, a 210-foot tower within the fort complex, is one of the most prominent landmarks visible from miles around. The fort features the Chini Mahal where Abul Hasan Tana Shah, the last king of Golconda, was imprisoned. The climb to the top takes visitors through several gates, dark tunnels, and past ingenious defense mechanisms. From the summit, the panoramic views of the Deccan plateau are spectacular. The fort represents a unique engineering achievement of medieval India, with innovations in military defense that were centuries ahead of their time.",
       history: "Built in the 12th century by the Yadava dynasty, the fort was later captured by Alauddin Khalji in 1296. Sultan Muhammad bin Tughlaq famously shifted his entire capital from Delhi to Daulatabad in 1327, forcing the entire population to march over 1,100 km.",
       nearbyPlaces: ["Aurangabad (15 km)", "Ellora Caves (15 km)", "Ajanta Caves (100 km)", "Bibi Ka Maqbara (13 km)", "Khuldabad (22 km)"]
@@ -279,7 +312,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "haji-ali",
       name: "Haji Ali Dargah",
-      image: gatewayIndia,
+      image: hajiAliDargah,
       description: "Haji Ali Dargah is one of Mumbai's most iconic landmarks, a stunning mosque and dargah (tomb) situated on an islet approximately 500 yards from the coast in Worli. Connected to the mainland by a narrow causeway that submerges during high tide, the dargah appears to float on the Arabian Sea — a sight that has captivated visitors for centuries. Built in 1431 CE, the structure houses the tomb of Pir Haji Ali Shah Bukhari, a wealthy merchant who gave up all his worldly possessions to travel and preach. The dargah's Indo-Islamic architecture features a stunning white marble facade, a tall minaret, and intricate mirror work inside the main hall. The causeway walk during low tide, with waves crashing on either side, is an unforgettable experience. People of all faiths visit this dargah, making it a symbol of Mumbai's secular and pluralistic character. The dargah also houses a small mosque where qawwali (devotional singing) performances take place on Thursday evenings and during the annual Urs festival.",
       history: "According to legend, Haji Ali traveled from Bukhara (modern Uzbekistan) to India in the 15th century. Before dying, he asked his followers to drop his casket into the sea, and it miraculously floated to this spot where the dargah was built. The current marble structure is a 20th-century renovation.",
       nearbyPlaces: ["Mahalakshmi Temple (1 km)", "Worli Sea Face (2 km)", "Bandra-Worli Sea Link (3 km)", "Marine Drive (5 km)", "Siddhivinayak Temple (4 km)"]
@@ -287,7 +320,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "dagdusheth",
       name: "Dagdusheth Halwai Ganpati",
-      image: ashtavinayak,
+      image: dagdushethTemple,
       description: "Dagdusheth Halwai Ganpati Temple is the most famous Ganesh temple in Pune and one of the richest temples in Maharashtra. Located in the heart of Pune near Shaniwar Wada, this temple was built by the sweetmeat seller (halwai) Dagdusheth Gadve and his wife Lakshmibai in 1893 after the tragic loss of their son to plague. They commissioned the idol as a way to channel their grief into devotion. The main Ganesh idol is adorned with approximately 40 kg of gold jewelry and is insured for a significant amount. The temple is most famous during the Ganesh Chaturthi festival when lakhs of devotees visit the elaborate decorations and pandal that changes theme every year. The temple trust manages extensive charitable activities including education, healthcare, and cultural programs. The Ganapati idol here is unique for its serene and peaceful expression that draws devotees seeking blessings for new beginnings. The temple area comes alive especially on Tuesdays and during the 10-day Ganesh festival when the entire neighborhood transforms into a vibrant celebration of devotion, culture, and community.",
       history: "After Dagdusheth's son died of plague in 1893, Lokmanya Tilak encouraged the public celebration of Ganesh Chaturthi as a means to unite people against British rule. The Dagdusheth Ganpati became central to this movement, making it one of the first 'Sarvajanik' (public) Ganpatis.",
       nearbyPlaces: ["Shaniwar Wada (0.3 km)", "Lal Mahal (1 km)", "Kasba Ganpati (0.5 km)", "Saras Baug Ganpati (3 km)", "Pataleshwar Cave Temple (3 km)"]
@@ -306,7 +339,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "kashid",
       name: "Kashid Beach",
-      image: alibag,
+      image: kashid,
       description: "Kashid Beach is one of the most beautiful white-sand beaches on the Maharashtra coast, located in Raigad district about 30 km from Alibag. Known for its crystal-clear blue waters and fine white sand — a rarity on India's western coast — Kashid is often compared to Goa's finest beaches. The beach stretches for about 3 km and is flanked by casuarina trees and rocky hills that provide a picturesque backdrop. Unlike many crowded beaches, Kashid maintains a relatively peaceful atmosphere, especially on weekdays. The beach is ideal for swimming as the waters are calm with gentle waves. Several beach shacks and small restaurants serve fresh seafood and local Konkani dishes. Adventure activities including ATV rides, horse riding, and water sports are available. The drive to Kashid through the coastal Konkan roads is itself a scenic journey with views of the Arabian Sea, rice paddies, and coconut groves. The nearby Phansad Wildlife Sanctuary adds an ecological dimension to the visit with opportunities to spot wildlife and birds in a coastal forest setting.",
       history: "Kashid has traditionally been a fishing village and is part of the ancient Konkan coast that served as a trading route for centuries. The beach gained tourism prominence in the 1990s as an alternative to overcrowded Goa beaches.",
       nearbyPlaces: ["Alibag (30 km)", "Murud-Janjira (25 km)", "Phansad Wildlife Sanctuary (10 km)", "Revdanda Fort (15 km)", "Korlai Fort & Lighthouse (18 km)"]
@@ -314,7 +347,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "murud",
       name: "Murud Beach",
-      image: alibag,
+      image: murudBeach,
       description: "Murud is a picturesque coastal town in Raigad district, best known for the spectacular Janjira Fort visible from its beach. The Murud Beach stretches for several kilometers with golden sand and calm waters, making it perfect for swimming and beach walks. The town serves as the gateway to the Murud-Janjira Fort, one of India's strongest sea forts, accessible by local sailboats from the beach. The area was historically ruled by the Siddi dynasty of African origin, lending a unique cultural flavor to the region. The Siddi Palace in Murud town, with its blend of Gothic and Islamic architecture, is worth visiting. The local cuisine features distinctive Siddi-influenced dishes along with traditional Konkani seafood preparations. The surrounding area includes several small fishing villages where visitors can experience authentic coastal Maharashtra life. During the Diwali season, the town comes alive with the traditional Shimga festival featuring unique cultural performances. The relatively undeveloped nature of the coast means pristine natural beauty and uncrowded beaches.",
       history: "Murud was the mainland capital of the Siddi rulers who controlled the Janjira Fort from the 16th to 20th century. The Siddis were originally from the Horn of Africa and created a unique Afro-Indian cultural synthesis visible in the town's architecture and traditions.",
       nearbyPlaces: ["Janjira Fort (1 km by boat)", "Kashid Beach (25 km)", "Phansad Wildlife Sanctuary (15 km)", "Alibag (55 km)", "Diveagar Beach (30 km)"]
@@ -322,7 +355,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "nagaon",
       name: "Nagaon Beach",
-      image: alibag,
+      image: nagaon,
       description: "Nagaon Beach is a serene coastal destination located about 8 km from Alibag in Raigad district. This beach is known for its clean golden sand, relatively calm waters, and excellent beach resort infrastructure that makes it popular among families and couples seeking a relaxing getaway. The beach offers various water sports including jet skiing, parasailing, bumper rides, and banana boat rides. Multiple beach resorts and cottages line the shore, offering comfortable accommodation with sea-facing views. The sunset views from Nagaon are particularly spectacular, with the sky turning into a canvas of oranges and purples over the Arabian Sea. The beach is less crowded compared to Alibag main beach, providing a more private experience. Local vendors sell fresh coconut water, roasted corn, and traditional snacks. The proximity to Alibag means easy access to historical sites like Kolaba Fort while enjoying the peaceful beach atmosphere. Weekend beach festivals and events add cultural vibrancy to this coastal retreat.",
       history: "Nagaon has been a traditional fishing village for centuries, part of the Konkan coastal belt that was integral to Maratha naval operations. Its development as a tourist destination began in the early 2000s with the establishment of beach resorts.",
       nearbyPlaces: ["Alibag (8 km)", "Varsoli Beach (5 km)", "Kolaba Fort (9 km)", "Kashid Beach (25 km)", "Kihim Beach (15 km)"]
@@ -330,7 +363,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "varsoli",
       name: "Varsoli Beach",
-      image: alibag,
+      image: varsoli,
       description: "Varsoli Beach is a quiet, less commercialized beach located near Alibag in Raigad district. Known for its clean shores and tranquil atmosphere, Varsoli offers a peaceful alternative to the more crowded Alibag Beach. The beach is characterized by its dark volcanic sand mixed with shells and its dramatic rock formations at either end. Fishing boats dot the shoreline, adding to the authentic coastal charm. The beach is popular among locals for early morning walks and fishing. Several small eateries near the beach serve fresh seafood including the famous Bombay Duck, surmai, and pomfret preparations. The beach is ideal for those seeking solitude and natural beauty without commercial tourist infrastructure. The area around Varsoli has several old Portuguese and Maratha-era structures worth exploring. The drive from Alibag to Varsoli passes through coconut and palm-fringed roads typical of the Konkan region.",
       history: "Varsoli has been a fishing hamlet for generations and remains largely untouched by heavy tourism, preserving its traditional coastal character and way of life.",
       nearbyPlaces: ["Alibag (4 km)", "Nagaon Beach (6 km)", "Kolaba Fort (5 km)", "Kihim Beach (10 km)"]
@@ -338,7 +371,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "kihim",
       name: "Kihim Beach",
-      image: alibag,
+      image: kihim,
       description: "Kihim Beach is a hidden gem on the Raigad coast, known for its dense tree cover that extends right up to the shoreline, creating natural shade canopies on the beach. This unique feature makes Kihim distinct from other beaches in the region. The beach is famous among birdwatchers as the coastal forest attracts numerous migratory birds during winter months. The beach has rocky patches interspersed with sandy stretches, making it interesting for shell collecting and tide pool exploration. Kihim is relatively unspoiled and maintains a rustic charm that appeals to nature lovers and photography enthusiasts. The area is known for its firefly displays during pre-monsoon months (May-June), creating a magical natural light show in the coastal forest. Several eco-friendly homestays and camping options are available for those wanting to experience authentic coastal Maharashtra living. The beach is also a nesting site for Olive Ridley sea turtles during certain months.",
       history: "Kihim has been a quiet fishing and farming village, known locally for its cashew and mango orchards. Its reputation as a nature destination grew through word-of-mouth among birdwatching and nature enthusiast communities.",
       nearbyPlaces: ["Alibag (12 km)", "Varsoli (10 km)", "Nagaon (15 km)", "Rewas Jetty (8 km)", "Mandwa Jetty (15 km)"]
@@ -354,7 +387,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "guhagar",
       name: "Guhagar Beach",
-      image: ganapatipule,
+      image: guhagarBeach,
       description: "Guhagar is a pristine beach town in Ratnagiri district, known for having one of the longest and cleanest beaches on the Konkan coast. The beach stretches for approximately 6 km with fine white sand and calm, clear waters ideal for swimming. Guhagar is surrounded by the lush green hills of the Sahyadri range on one side and the azure Arabian Sea on the other, creating a spectacular landscape. The town is famous for its Vyadeshwar Temple, an ancient Shiva temple built in Hemadpanthi style. The local cuisine features outstanding Konkani seafood, especially the sol kadhi (coconut milk and kokum drink) and fish curries. Unlike many other beach destinations, Guhagar has maintained its peaceful, village-like atmosphere with minimal commercialization. The beach is known for its spectacular sunsets and bioluminescent plankton that sometimes light up the waves at night. Coconut and betel nut palm groves surround the town, adding to its tropical charm. Guhagar also serves as a base for visiting nearby attractions in the Konkan region.",
       history: "Guhagar derives its name from 'Guha' meaning cave and 'Gar' meaning town — a reference to ancient caves in the surrounding hills. The town has been a prominent settlement on the Konkan coast since the Shilahara dynasty period.",
       nearbyPlaces: ["Velneshwar (25 km)", "Dapoli (35 km)", "Anjarle (15 km)", "Hedvi (10 km)", "Ratnagiri (65 km)"]
@@ -362,7 +395,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "are-ware",
       name: "Are Ware Beach",
-      image: ganapatipule,
+      image: areWare,
       description: "Are Ware is a stunning, relatively unknown beach located near Ganapatipule in Ratnagiri district. This double beach — two beaches separated by a rocky headland — offers one of the most scenic landscapes on the Konkan coast. The northern beach (Are) features golden sand and gentle waves, while the southern beach (Ware) has a more rugged character with dramatic rock formations. The headland between the two beaches provides excellent viewpoints for photography and sunset watching. The area is surrounded by coconut and cashew plantations, creating a quintessential Konkan landscape. Due to its relatively remote location, Are Ware remains uncrowded even during peak seasons, making it perfect for those seeking solitude. The local fishing community here follows traditional fishing methods using wooden boats and nets. Fresh catch including pomfret, surmai, and prawns can be purchased directly from fishermen. Dolphin sightings are common in the waters off Are Ware, especially during early morning hours.",
       history: "Are Ware has been a traditional fishing community for generations. The twin beaches were relatively unknown outside the Konkan region until recent years when improved road connectivity brought it to the attention of intrepid travelers.",
       nearbyPlaces: ["Ganapatipule (35 km)", "Ratnagiri (20 km)", "Pawas (15 km)", "Jaigad Fort (25 km)", "Bhatye Beach (10 km)"]
@@ -370,7 +403,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "karde",
       name: "Karde Beach",
-      image: ganapatipule,
+      image: karde,
       description: "Karde Beach is a serene, secluded beach near Dapoli in Ratnagiri district, known as one of the most turtle-friendly beaches in Maharashtra. During the nesting season (November to March), Olive Ridley sea turtles come ashore to lay their eggs, and local conservation groups protect the nests until the hatchlings emerge. The beach is long and wide with soft golden sand, bordered by casuarina trees and coconut palms. The waters are generally calm and suitable for swimming. Karde is a favorite among nature lovers and eco-tourists who appreciate its unspoiled beauty and wildlife conservation efforts. Several eco-friendly homestays operated by local families offer authentic Konkani hospitality with home-cooked meals featuring fresh seafood. The surrounding area features laterite plateaus covered with wildflowers during monsoon, creating spectacular landscapes. The beach is also popular for camping under the stars, with minimal light pollution offering excellent stargazing opportunities.",
       history: "Karde has been a traditional Konkani fishing village. Its importance as a turtle nesting site was recognized in the early 2000s when local conservation organizations began protecting nests, making it one of Maharashtra's key marine wildlife conservation sites.",
       nearbyPlaces: ["Dapoli (15 km)", "Murud (Ratnagiri) (10 km)", "Anjarle (20 km)", "Harnai Port (12 km)", "Kelshi Beach (18 km)"]
@@ -378,7 +411,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "velneshwar",
       name: "Velneshwar",
-      image: ganapatipule,
+      image: velneshwarImg,
       description: "Velneshwar is a small temple town on the Konkan coast in Ratnagiri district, centered around the ancient Velneshwar Shiva Temple which sits dramatically at the edge of the beach. The temple, believed to be over 1,000 years old, is built in traditional Konkan style with a tile roof and wooden structure, creating a photogenic silhouette against the Arabian Sea. The Velneshwar Beach is known for its clean sand, clear waters, and the unique sight of a temple standing sentinel at the shoreline. The beach is relatively less commercialized and maintains its natural beauty. The surrounding area features dense coconut groves, mango orchards, and cashew plantations typical of the Konkan landscape. The temple town comes alive during Maha Shivaratri and Shravan Somvar when devotees flock for prayers. The MTDC resort near the beach provides comfortable accommodation for tourists. The combination of spiritual significance and natural beauty makes Velneshwar a unique destination that appeals to both pilgrims and beach lovers.",
       history: "The Velneshwar Temple has ancient origins with the Shivalinga believed to be self-manifested. The temple has been a site of worship for coastal communities for over a millennium, serving as both a spiritual center and a landmark for sailors navigating the Konkan coast.",
       nearbyPlaces: ["Guhagar (25 km)", "Ganapatipule (50 km)", "Hedvi Ganpati (15 km)", "Dapoli (40 km)", "Ratnagiri (60 km)"]
@@ -386,7 +419,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "anjarle",
       name: "Anjarle",
-      image: ganapatipule,
+      image: anjarle,
       description: "Anjarle is a picturesque coastal village in Dapoli taluka of Ratnagiri district, known for its pristine beach, ancient Kadyavarcha Ganpati temple, and turtle conservation. The Kadyavarcha Ganpati (Ganpati on the cliff) temple sits atop a hill overlooking the beach and the Jog River estuary, offering panoramic views that are among the most beautiful in the Konkan. The Anjarle Beach is a nesting site for Olive Ridley turtles, and conservation programs run by local villagers protect the nests during breeding season. The beach has a unique feature — a creek that flows into the sea, creating interesting tidal patterns and mangrove ecosystems. The village has traditional Konkani houses with sloping tile roofs and ornate wooden carvings. The Bhatye estuary nearby supports a rich ecosystem of mangroves, crabs, and migratory birds. Anjarle offers a perfect blend of beach, heritage, nature, and authentic rural Konkan experience that is becoming increasingly rare on the developing coastline.",
       history: "Anjarle has been a settlement since ancient times with references in historical records of the Konkan. The Kadyavarcha Ganpati temple dates back several centuries and has been a navigational landmark for sailors along the coast.",
       nearbyPlaces: ["Dapoli (18 km)", "Karde Beach (20 km)", "Harnai Port (15 km)", "Guhagar (15 km)", "Murud (Ratnagiri) (12 km)"]
@@ -405,7 +438,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "pench",
       name: "Pench National Park",
-      image: tadoba,
+      image: penchPark,
       description: "Pench National Park, straddling the Maharashtra-Madhya Pradesh border in Nagpur district, is believed to be the inspiration for Rudyard Kipling's 'The Jungle Book.' Named after the Pench River that flows through the park, this tiger reserve covers about 758 sq km and features undulating terrain, teak forests, and the scenic Totladoh reservoir. The Maharashtra side of Pench offers excellent wildlife viewing with healthy populations of tigers, leopards, wild dogs, and over 285 species of birds. The park's varied habitat — from dense forests to open meadows — supports a diverse ecosystem. The Pench River and its tributaries create wetland habitats attracting water birds and marsh crocodiles. Jeep safaris through the park's multiple zones provide opportunities to explore different landscapes and wildlife habitats. The park is particularly known for its excellent birdwatching opportunities, with species like the Indian pitta, Malabar pied hornbill, and various raptors. The buffer zone offers nature walks and cycling trails for a more intimate experience with nature.",
       history: "Declared a national park in 1975 and a tiger reserve in 1999, Pench has gained international fame as Kipling's jungle. The park's location at the southern tip of the Central Indian tiger landscape makes it a crucial corridor for tiger movement between reserves.",
       nearbyPlaces: ["Nagpur (80 km)", "Ramtek (50 km)", "Khawasa (25 km)", "Seoni (60 km)", "Totladoh Dam (10 km)"]
@@ -413,7 +446,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "melghat",
       name: "Melghat Tiger Reserve",
-      image: tadoba,
+      image: melghat,
       description: "Melghat Tiger Reserve is located in the northern part of the Amravati district in the Satpura mountain range. The name 'Melghat' means 'meeting of the ghats (hills)' and aptly describes the rugged, hilly terrain of this wilderness area. Spread over 2,768 sq km, it is one of the original nine tiger reserves established in India under Project Tiger in 1974. The reserve's dense teak forests, mixed deciduous woodlands, and bamboo groves shelter a diverse array of wildlife including tigers, leopards, sloth bears, wild dogs, flying squirrels, and the rare forest owlet. The Sipna River and its tributaries form the lifeline of the reserve. Melghat is also known for its rich tribal heritage, with the Korku tribe maintaining their traditional lifestyle within the reserve boundaries. The park has several trekking trails including the trek to Chikhaldara, the only hill station in the Vidarbha region. The Wan Sanctuary within Melghat is famous for its population of sambar deer and is an important breeding ground for tigers.",
       history: "One of India's first Project Tiger reserves established in 1974, Melghat has a long conservation history. The area was a reserved forest during British rule. The Korku tribe has inhabited these forests for centuries, coexisting with wildlife in a traditional sustainable manner.",
       nearbyPlaces: ["Chikhaldara (20 km)", "Amravati (90 km)", "Paratwada (50 km)", "Akot (60 km)", "Dharni (30 km)"]
@@ -421,7 +454,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "sanjay-gandhi",
       name: "Sanjay Gandhi National Park",
-      image: tadoba,
+      image: sanjayGandhi,
       description: "Sanjay Gandhi National Park (SGNP) is a remarkable oasis of wilderness within the heart of Mumbai, one of the world's most densely populated cities. Spread over 87 sq km, it is one of the most visited national parks in the world, attracting over 2 million visitors annually. The park is home to a significant population of leopards — approximately 40 — making it the area with the highest density of leopards living alongside a human population of over 20 million. The Kanheri Caves within the park are a group of 109 Buddhist rock-cut caves dating from the 1st century BCE to the 10th century CE, featuring prayer halls, living quarters, and water cisterns. The park also features two lakes (Tulsi and Vihar) that supply drinking water to Mumbai, a lion and tiger safari, nature trails, and the famous toy train ride for children. The diverse ecosystem includes mixed deciduous forest with species like teak and bamboo, supporting wildlife including spotted deer, langurs, flying foxes, and numerous bird species. The park serves as the lungs of Mumbai, playing a crucial role in the city's ecology.",
       history: "Originally called Borivali National Park, it was renamed after Sanjay Gandhi in 1981. The park's history is intertwined with Mumbai's development — British-era records show it was maintained as a catchment area for the city's water supply since the 1850s.",
       nearbyPlaces: ["Kanheri Caves (inside park)", "Goregaon Film City (5 km)", "Borivali (2 km)", "Powai Lake (15 km)", "Aarey Colony (8 km)"]
@@ -429,7 +462,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "navegaon",
       name: "Navegaon National Park",
-      image: tadoba,
+      image: navegaon,
       description: "Navegaon National Park is a scenic wildlife destination located in the Gondia district of eastern Maharashtra. Centered around the beautiful Navegaon Bandh (lake), this park covers approximately 134 sq km of dry deciduous forest. The lake serves as a magnet for migratory waterfowl during winter months, making Navegaon a paradise for birdwatchers. Over 300 species of birds have been recorded here, including bar-headed geese, brahminy ducks, pintails, and teals. The park's forests shelter wildlife such as leopards, wild boars, barking deer, sambar, and the Indian pangolin. The scenic boat rides on the Navegaon Lake surrounded by forested hills offer a serene experience. The park features several watchtowers and machans (tree platforms) for wildlife observation. The Itiadoh Dam nearby creates additional wetland habitat. The park is less crowded compared to more famous reserves, offering a tranquil wildlife experience in the heart of the Vidarbha region.",
       history: "The Navegaon Bandh was originally built by the Gond kings as a water reservoir. The area was declared a national park in 1975 to protect the rich biodiversity of the region, particularly the migratory bird populations.",
       nearbyPlaces: ["Gondia (40 km)", "Nagzira (35 km)", "Nagpur (150 km)", "Itiadoh Dam (20 km)", "Bhandara (60 km)"]
@@ -437,7 +470,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "gugamal",
       name: "Gugamal National Park",
-      image: tadoba,
+      image: gugamal,
       description: "Gugamal National Park is part of the larger Melghat Tiger Reserve, located in the Satpura hills of Amravati district. This park covers about 361 sq km and represents some of the most pristine wilderness in Maharashtra. The terrain is extremely rugged with deep valleys, steep cliffs, and dense teak forests. The park is known for its rich biodiversity including tigers, leopards, Indian bison (gaur), giant squirrels, and the rare ratel (honey badger). The Sipna and Gadga rivers flow through the park, creating beautiful valleys and gorges. Gugamal is less accessible than other wildlife parks, which has helped preserve its wilderness character. The park offers opportunities for serious trekkers and wildlife enthusiasts willing to venture into remote areas. Bird diversity is excellent with over 200 species recorded. The tribal Korku communities living in and around the park maintain traditional practices of forest resource management.",
       history: "Originally a hunting reserve during British rule, Gugamal was declared a national park in 1975 as part of the Melghat Tiger Reserve under Project Tiger, one of India's earliest tiger conservation initiatives.",
       nearbyPlaces: ["Chikhaldara (10 km)", "Amravati (95 km)", "Dharni (25 km)", "Semadoh (15 km)"]
@@ -445,7 +478,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "chandoli",
       name: "Chandoli National Park",
-      image: tadoba,
+      image: chandoli,
       description: "Chandoli National Park, located in the Sangli district of western Maharashtra, is part of the Sahyadri Tiger Reserve and covers approximately 318 sq km. The park is situated along the crest of the Western Ghats, one of the world's biodiversity hotspots. The dense tropical evergreen and semi-evergreen forests receive heavy rainfall, creating a lush, green wilderness. The park is home to a variety of wildlife including tigers, leopards, Indian bison, giant squirrels, sloth bears, and the rare Malabar pied hornbill. The Warna River and Chandoli Dam form the eastern boundary, providing aquatic habitats. The monsoon season transforms the park into a magical landscape with countless waterfalls and streams. The park is known for its rich butterfly diversity with over 100 species recorded. The proximity to the Koyna backwaters adds scenic beauty and provides opportunities for combining wildlife viewing with boating. Chandoli's location in the Western Ghats makes it ecologically important as a corridor connecting different protected areas.",
       history: "Chandoli was originally a wildlife sanctuary established in 1985 and was upgraded to a national park in 2004. In 2007, it became part of the Sahyadri Tiger Reserve, recognizing its importance for big cat conservation in the Western Ghats.",
       nearbyPlaces: ["Sangli (90 km)", "Kolhapur (100 km)", "Karad (60 km)", "Koyna Dam (30 km)", "Patan (40 km)"]
@@ -453,7 +486,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "bhimashankar-wls",
       name: "Bhimashankar Wildlife Sanctuary",
-      image: tadoba,
+      image: bhimashankarWls,
       description: "Bhimashankar Wildlife Sanctuary is located in the Sahyadri range of the Western Ghats in Pune district. While the famous Bhimashankar Jyotirlinga temple attracts pilgrims, the surrounding forest sanctuary of approximately 131 sq km is a biodiversity treasure. The sanctuary is most famous as the habitat of the Indian Giant Squirrel (Malabar Giant Squirrel or Shekru), which is the state animal of Maharashtra. These magnificent creatures with their colorful fur can be spotted leaping between trees in the dense canopy. The sanctuary's forests include tropical semi-evergreen and moist deciduous types, with species like hirda, teak, and ain dominating. Other wildlife includes leopards, barking deer, wild boar, sambar, langurs, and numerous butterfly species. The monsoon season brings spectacular waterfalls and the forest transforms into a misty green paradise. Popular trekking routes to the temple pass through the sanctuary, offering combined spiritual and wildlife experiences. Bird diversity is excellent with species like the Malabar Whistling Thrush and forest eagles.",
       history: "The sanctuary was established in 1984 to protect the unique Western Ghats ecosystem and specifically the Indian Giant Squirrel population. It is part of the UNESCO World Heritage-listed Western Ghats biogeographic zone.",
       nearbyPlaces: ["Khandas Village (3 km)", "Manchar (50 km)", "Pune (110 km)", "Rajgurunagar (60 km)", "Narayangad (40 km)"]
@@ -461,7 +494,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "radhanagri",
       name: "Radhanagri Wildlife Sanctuary",
-      image: tadoba,
+      image: radhanagri,
       description: "Radhanagri Wildlife Sanctuary, also known as Dajipur Wildlife Sanctuary, is located in Kolhapur district and is famous for its Indian Bison (Gaur) population — earning it the name 'Bison Sanctuary.' Spread over approximately 282 sq km of the Western Ghats, the sanctuary features dense tropical forests with some of the highest rainfall areas in Maharashtra. The Radhanagri Dam and lake add a scenic dimension with mist rising from the water surface during cool mornings. Besides the majestic gaur, the sanctuary is home to leopards, sloth bears, barking deer, wild boar, and the Indian giant squirrel. Over 225 species of birds have been recorded, making it an excellent birdwatching destination. The sanctuary's watchtowers and nature trails provide opportunities for wildlife observation in a pristine setting. The surrounding area features coffee and pepper plantations, adding an agricultural tourism dimension. The monsoon season transforms the sanctuary into a verdant paradise with numerous waterfalls.",
       history: "Originally established as a sanctuary in 1958 to protect the Indian Bison, Radhanagri was one of the early wildlife conservation efforts in Maharashtra. The dam was built in the 1950s and the resulting lake became an integral part of the ecosystem.",
       nearbyPlaces: ["Kolhapur (65 km)", "Radhanagri Town (10 km)", "Dajipur (5 km)", "Panhala Fort (50 km)", "Gaganbawda (25 km)"]
@@ -469,7 +502,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "nagzira",
       name: "Nagzira Wildlife Sanctuary",
-      image: tadoba,
+      image: nagzira,
       description: "Nagzira Wildlife Sanctuary is a compact but biodiversity-rich protected area in the Gondia and Bhandara districts of eastern Maharashtra. Spread over just 152 sq km, this sanctuary punches well above its weight in terms of wildlife diversity. The dry deciduous forests centered around the picturesque Nagzira Lake shelter a healthy population of tigers, leopards, sloth bears, wild dogs, Indian bison, and the four-horned antelope. The sanctuary is known for high wildlife sighting rates due to its compact size and the Nagzira Lake that draws animals to its banks. The boat safari on the lake offers unique perspectives on wildlife and the forested hills surrounding it. The butterfly garden and nature interpretation center at the sanctuary entrance provide educational experiences. Nagzira is strategically located between Tadoba and Kanha tiger reserves, forming part of the central Indian tiger landscape. The relatively easy accessibility and high success rate for wildlife sightings make it popular among first-time wildlife visitors.",
       history: "Declared a wildlife sanctuary in 1970, Nagzira has emerged as an important link in the central Indian tiger corridor. Recent years have seen increased tiger presence, highlighting its role in connecting larger tiger reserves in the region.",
       nearbyPlaces: ["Navegaon (35 km)", "Gondia (45 km)", "Bhandara (60 km)", "Nagpur (140 km)", "Tirora (20 km)"]
@@ -477,7 +510,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "tipeshwar",
       name: "Tipeshwar Wildlife Sanctuary",
-      image: tadoba,
+      image: tipeshwarImg,
       description: "Tipeshwar Wildlife Sanctuary is located in Yavatmal district and is one of the emerging tiger habitats in Maharashtra's Vidarbha region. Spread over about 149 sq km, this sanctuary features dry deciduous forests along the banks of the Tipeshwar Nala and Pench River tributaries. The sanctuary has gained significance for its growing tiger population, acting as a dispersal area for tigers from nearby reserves. The terrain includes hills, plateaus, and valleys covered with teak, bamboo, and mixed deciduous forests. Wildlife includes tigers, leopards, sloth bears, wild boar, nilgai, and chinkara. The birdlife is diverse with over 150 species recorded, including several raptor species. The relatively recent growth in tourism infrastructure means the sanctuary offers a raw, less-managed wildlife experience. The tribal communities in the surrounding area add cultural richness to the visit. The sanctuary is particularly beautiful during the post-monsoon months when the green forest contrasts with rocky outcrops.",
       history: "Tipeshwar was declared a wildlife sanctuary in 1997 to protect the remaining forests and wildlife in the Yavatmal region. It has since become an important component of the Vidarbha tiger landscape and a priority area for Project Tiger.",
       nearbyPlaces: ["Pandharkawda (20 km)", "Yavatmal (85 km)", "Mahur (60 km)", "Nanded (120 km)", "Nagpur (200 km)"]
@@ -485,7 +518,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "karnala",
       name: "Karnala Bird Sanctuary",
-      image: tadoba,
+      image: karnalaImg,
       description: "Karnala Bird Sanctuary, located at the foot of the Karnala Fort in Raigad district, is a popular birdwatching destination just 65 km from Mumbai. The sanctuary covers about 12 sq km and is known for attracting over 222 species of birds, including 37 migratory species that visit during winter. The Karnala Fort, perched atop a hill within the sanctuary, provides an excellent trekking destination with panoramic views of the surrounding forests. The trail to the fort passes through mixed deciduous and semi-evergreen forests alive with birdsong. Common sightings include the Malabar grey hornbill, crested serpent eagle, paradise flycatcher, and various woodpeckers. The monsoon months bring a dramatic transformation with lush greenery and waterfalls. The sanctuary's proximity to Mumbai makes it an ideal day trip for nature enthusiasts. The nature trail within the sanctuary is well-marked and suitable for families. The combination of birdwatching, trekking, and the historic fort makes Karnala a multifaceted nature destination.",
       history: "The area around Karnala was declared a bird sanctuary in 1968, making it one of the first protected areas specifically for bird conservation in Maharashtra. The Karnala Fort dates back to the Rashtrakuta dynasty period.",
       nearbyPlaces: ["Panvel (12 km)", "Navi Mumbai (35 km)", "Mumbai (65 km)", "Matheran (40 km)", "Alibag (55 km)"]
@@ -493,7 +526,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "lonar",
       name: "Lonar Crater",
-      image: tadoba,
+      image: lonar,
       description: "Lonar Crater is a unique geological wonder — a meteorite impact crater filled with both saline and alkaline water, located in the Buldhana district. Formed approximately 50,000 years ago by a meteorite impact, it is the only known hypervelocity impact crater in basaltic rock anywhere in the world. The crater has a diameter of about 1.8 km and is roughly 150 meters deep. The lake at the bottom has both alkaline and saline properties, supporting unique microorganisms including those similar to organisms found in alien environments. The crater rim is covered with dense forest harboring peacocks, deer, langurs, and numerous bird species. Several ancient temples dot the crater rim, including the Daitya Sudan Temple dedicated to Vishnu and the Kamalja Devi Temple. In 2020, the lake gained worldwide attention when it turned pink overnight due to a bloom of salt-loving organisms. Scientists from NASA and other space agencies have studied Lonar as an analog for impact craters on Mars and the Moon.",
       history: "The crater was formed by a meteorite impact around 50,000 years ago. Ancient texts refer to the lake, and the surrounding temples date from the Chalukya and Yadava periods. Modern scientific study began with British geologists in the 1820s, and it was confirmed as a meteorite crater in 1973.",
       nearbyPlaces: ["Mehkar (25 km)", "Buldhana (80 km)", "Aurangabad (140 km)", "Jalna (100 km)", "Washim (80 km)"]
@@ -501,7 +534,7 @@ export const categoryData: Record<string, Location[]> = {
     {
       id: "amboli",
       name: "Amboli",
-      image: tadoba,
+      image: amboli,
       description: "Amboli is a hill station and biodiversity hotspot located in the Sindhudurg district at an elevation of about 690 meters in the Western Ghats. It is the last hill station before the Goa border and receives extremely heavy rainfall, making it one of the wettest places in Maharashtra. Amboli is famous for its exceptional biodiversity, particularly its amphibian diversity — several species of frogs have been discovered here for the first time, including the Amboli Bush Frog and Amboli Toad. The area is a herpetologist's paradise with rare species of snakes, lizards, and geckos found in its forests. During monsoon season, the hills come alive with hundreds of waterfalls, the most famous being the Amboli Waterfall and Nagatta Fall. The Hiranyakeshi River originates near Amboli, and its pristine waters flow through enchanting forest settings. The Sunset Point and Sea View Point offer stunning vistas of the Arabian Sea visible from the hilltop. The unique microclimate supports carnivorous plants and rare orchids found nowhere else.",
       history: "Amboli was developed as a hill station during British rule due to its pleasant climate. Its ecological importance was recognized in recent decades when scientists discovered numerous new species, establishing it as one of India's most important biodiversity hotspots.",
       nearbyPlaces: ["Sawantwadi (30 km)", "Vengurla (40 km)", "Sindhudurg Fort (60 km)", "Goa Border (20 km)", "Radhanagri (90 km)"]
