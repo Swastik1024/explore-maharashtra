@@ -44,7 +44,7 @@ const HalfWheel = ({ items, selectedIndex, onSelect }: HalfWheelProps) => {
       className="relative w-[460px] h-[750px] md:w-[520px] md:h-[850px] lg:w-[560px] lg:h-[900px] overflow-hidden"
       onWheel={handleWheel}
     >
-      {/* Wheel container - anchored to LEFT, selected item appears on RIGHT */}
+      {/* Wheel container - center anchored off-screen right, left half visible */}
       <div
         className="absolute right-0 top-1/2 origin-center transition-transform duration-500 ease-out"
         style={{
@@ -61,7 +61,7 @@ const HalfWheel = ({ items, selectedIndex, onSelect }: HalfWheelProps) => {
 
         {/* Items on circumference */}
         {items.map((item, i) => {
-          const angle = i * arcPerItem - 90;
+          const angle = i * arcPerItem + 180;
           const rad = (angle * Math.PI) / 180;
           const x = radius + radius * 0.82 * Math.cos(rad);
           const y = radius + radius * 0.82 * Math.sin(rad);
