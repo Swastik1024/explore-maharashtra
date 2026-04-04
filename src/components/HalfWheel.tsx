@@ -44,7 +44,7 @@ const HalfWheel = ({ items, selectedIndex, onSelect }: HalfWheelProps) => {
       className="relative w-[460px] h-[750px] md:w-[520px] md:h-[850px] lg:w-[560px] lg:h-[900px] overflow-hidden"
       onWheel={handleWheel}
     >
-      {/* Wheel container - anchored to LEFT, selected item appears on RIGHT */}
+      {/* Wheel container - center anchored off-screen right, left half visible */}
       <div
         className="absolute right-0 top-1/2 origin-center transition-transform duration-500 ease-out"
         style={{
