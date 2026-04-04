@@ -87,7 +87,16 @@ const CategoryPage = () => {
 
         <main className="flex-1 flex items-center">
           <div className="flex w-full items-center">
-            {/* Left: Selected location info */}
+            {/* Left: Half Wheel */}
+            <div className="flex-shrink-0">
+              <HalfWheel
+                items={locations.map((l) => ({ id: l.id, name: l.name, image: l.image }))}
+                selectedIndex={selectedIndex}
+                onSelect={setSelectedIndex}
+              />
+            </div>
+
+            {/* Right: Selected location info */}
             <div className="flex-1 px-8 md:px-16 max-w-xl">
               <div className="animate-fade-up" key={selected.id}>
                 <h2 className="text-3xl md:text-4xl font-heading font-bold text-gradient-gold mb-4">
@@ -104,15 +113,6 @@ const CategoryPage = () => {
                   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </button>
               </div>
-            </div>
-
-            {/* Right: Half Wheel */}
-            <div className="flex-shrink-0">
-              <HalfWheel
-                items={locations.map((l) => ({ id: l.id, name: l.name, image: l.image }))}
-                selectedIndex={selectedIndex}
-                onSelect={setSelectedIndex}
-              />
             </div>
           </div>
         </main>
