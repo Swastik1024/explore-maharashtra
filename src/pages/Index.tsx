@@ -35,6 +35,24 @@ const Index = () => {
           Start Now
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </button>
+
+        {/* Contributors */}
+        <div className="mt-16 pt-8 border-t border-border/30">
+          <p className="text-muted-foreground font-body text-xs tracking-widest uppercase mb-4">Contributors</p>
+          <div className="grid grid-cols-2 gap-3 max-w-md mx-auto">
+            {[
+              { name: "Swastik Phapale", prn: "125B1F212" },
+              { name: "Pratik Phapale", prn: "125B1F210" },
+              { name: "Swapnil Jadhav", prn: "125B1F211" },
+              { name: "Sarthak Gandhi", prn: "125B1F201" },
+            ].map((c) => (
+              <div key={c.prn} className="bg-card/40 backdrop-blur-sm border border-border/30 rounded-lg px-4 py-2.5">
+                <p className="text-foreground/90 font-body text-sm font-semibold">{c.name}</p>
+                <p className="text-muted-foreground font-body text-xs">PRN: {c.prn}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </div>
   );

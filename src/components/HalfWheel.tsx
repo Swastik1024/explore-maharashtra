@@ -17,10 +17,8 @@ const HalfWheel = ({ items, selectedIndex, onSelect }: HalfWheelProps) => {
   const [rotation, setRotation] = useState(0);
   const itemCount = items.length;
 
-  // Each item spans an arc portion of the visible half (180 degrees)
-  const arcPerItem = 180 / Math.max(itemCount, 1);
+  const arcPerItem = 360 / Math.max(itemCount, 1);
 
-  // Sync rotation with selectedIndex
   useEffect(() => {
     setRotation(-selectedIndex * arcPerItem);
   }, [selectedIndex, arcPerItem]);
@@ -29,28 +27,30 @@ const HalfWheel = ({ items, selectedIndex, onSelect }: HalfWheelProps) => {
     (e: React.WheelEvent) => {
       e.preventDefault();
       const direction = e.deltaY > 0 ? 1 : -1;
-      const newIndex = Math.min(Math.max(selectedIndex + direction, 0), itemCount - 1);
+      // Infinite scroll: wrap around
+      const newIndex = ((selectedIndex + direction) % itemCount + itemCount) % itemCount;
       onSelect(newIndex);
     },
     [selectedIndex, itemCount, onSelect]
   );
 
-  // Wheel radius - make it large
-  const radius = 320;
+  const radius = 420;
+  const circleSelected = 110;
+  const circleNormal = 85;
 
   return (
     <div
       ref={wheelRef}
-      className="relative w-[340px] h-[640px] md:w-[400px] md:h-[700px] lg:w-[450px] lg:h-[800px] overflow-hidden"
+      className="relative w-[460px] h-[750px] md:w-[520px] md:h-[850px] lg:w-[560px] lg:h-[900px] overflow-hidden"
       onWheel={handleWheel}
     >
-      {/* The half wheel container - positioned so only right half shows */}
+      {/* Wheel container - flipped to RIGHT side (wheel on right, visible half on left) */}
       <div
-        className="absolute right-0 top-1/2 origin-center transition-transform duration-500 ease-out"
+        className="absolute left-0 top-1/2 origin-center transition-transform duration-500 ease-out"
         style={{
           width: `${radius * 2}px`,
           height: `${radius * 2}px`,
-          transform: `translate(50%, -50%) rotate(${rotation}deg)`,
+          transform: `translate(-50%, -50%) rotate(${rotation}deg)`,
         }}
       >
         {/* Wheel circle border */}
@@ -61,12 +61,12 @@ const HalfWheel = ({ items, selectedIndex, onSelect }: HalfWheelProps) => {
 
         {/* Items on circumference */}
         {items.map((item, i) => {
-          const angle = i * arcPerItem - 90; // Start from top
+          const angle = i * arcPerItem - 90;
           const rad = (angle * Math.PI) / 180;
-          const x = radius + radius * 0.85 * Math.cos(rad);
-          const y = radius + radius * 0.85 * Math.sin(rad);
+          const x = radius + radius * 0.82 * Math.cos(rad);
+          const y = radius + radius * 0.82 * Math.sin(rad);
           const isSelected = i === selectedIndex;
-          const circleSize = isSelected ? 90 : 70;
+          const circleSize = isSelected ? circleSelected : circleNormal;
 
           return (
             <button
