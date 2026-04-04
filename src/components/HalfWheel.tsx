@@ -61,7 +61,7 @@ const HalfWheel = ({ items, selectedIndex, onSelect }: HalfWheelProps) => {
 
         {/* Items on circumference */}
         {items.map((item, i) => {
-          const angle = i * arcPerItem - 90;
+          const angle = i * arcPerItem + 180;
           const rad = (angle * Math.PI) / 180;
           const x = radius + radius * 0.82 * Math.cos(rad);
           const y = radius + radius * 0.82 * Math.sin(rad);
