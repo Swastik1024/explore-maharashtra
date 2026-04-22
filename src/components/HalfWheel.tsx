@@ -1,4 +1,4 @@
-import { useState, useCallback, useRef, useEffect } from "react";
+import { useState, useRef, useEffect } from "react";
 
 interface WheelItem {
   id: string;
@@ -23,16 +23,27 @@ const HalfWheel = ({ items, selectedIndex, onSelect }: HalfWheelProps) => {
     setRotation(-selectedIndex * arcPerItem);
   }, [selectedIndex, arcPerItem]);
 
-  const handleWheel = useCallback(
-    (e: React.WheelEvent) => {
+  const lastScrollTime = useRef(0);
+
+  useEffect(() => {
+    const el = wheelRef.current;
+    if (!el) return;
+
+    const handleWheelNative = (e: WheelEvent) => {
       e.preventDefault();
+      const now = Date.now();
+      // Throttle to prevent too-fast scrolling
+      if (now - lastScrollTime.current < 200) return;
+      lastScrollTime.current = now;
+
       const direction = e.deltaY > 0 ? 1 : -1;
-      // Infinite scroll: wrap around
       const newIndex = ((selectedIndex + direction) % itemCount + itemCount) % itemCount;
       onSelect(newIndex);
-    },
-    [selectedIndex, itemCount, onSelect]
-  );
+    };
+
+    el.addEventListener("wheel", handleWheelNative, { passive: false });
+    return () => el.removeEventListener("wheel", handleWheelNative);
+  }, [selectedIndex, itemCount, onSelect]);
 
   const radius = 420;
   const circleSelected = 110;
@@ -42,7 +53,6 @@ const HalfWheel = ({ items, selectedIndex, onSelect }: HalfWheelProps) => {
     <div
       ref={wheelRef}
       className="relative w-[460px] h-[750px] md:w-[520px] md:h-[850px] lg:w-[560px] lg:h-[900px] overflow-hidden"
-      onWheel={handleWheel}
     >
       {/* Wheel container - center anchored off-screen right, left half visible */}
       <div
