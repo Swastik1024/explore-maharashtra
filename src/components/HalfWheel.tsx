@@ -53,7 +53,6 @@ const HalfWheel = ({ items, selectedIndex, onSelect }: HalfWheelProps) => {
     <div
       ref={wheelRef}
       className="relative w-[460px] h-[750px] md:w-[520px] md:h-[850px] lg:w-[560px] lg:h-[900px] overflow-hidden"
-      onWheel={handleWheel}
     >
       {/* Wheel container - center anchored off-screen right, left half visible */}
       <div
